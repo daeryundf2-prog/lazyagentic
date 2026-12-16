@@ -1,13 +1,13 @@
 {
   "name": "lazyagentic",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "rulesVersion": "3.30.0",
-  "description": "Agentic governance sanctuary for Google Antigravity (Gemini 3.8 Flash, Claude Opus/Sonnet 5.5) — situational routing and natural Korean prose policy.",
+  "description": "Agentic governance sanctuary for Google Antigravity (Gemini 4 Argon, Gemini 3.8 Flash, Claude Opus/Sonnet 5.5) — situational routing and natural Korean prose policy.",
   "author": {
     "name": "daeryundf2-prog",
     "url": "https://github.com/daeryundf2-prog"
   },
-  "license": "MIT",
+  "license": "UNLICENSED",
   "repository": "https://github.com/daeryundf2-prog/lazyagentic",
   "engines": {
     "hosts": ["antigravity", "claude-code", "gemini-cli"]

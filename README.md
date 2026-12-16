@@ -1,6 +1,5 @@
 # LazyAgentic — Agentic Sanctuary & Prompt Governance
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Architecture: Rules + opt-in guards](https://img.shields.io/badge/Architecture-Rules%20%2B%20opt--in%20guards-orange.svg?style=flat-square)](RULES.md)
 [![Integrity: Advisory](https://img.shields.io/badge/Integrity-Advisory%20(fail--closed%20opt--in)-yellow.svg?style=flat-square)](rules/00-instinct.md)
 
@@ -13,7 +12,7 @@ LazyAgentic is the governance plugin in the Lazy series. The main plugin is **ru
 
 ## What ships
 
-- **11 rule modules**, routed on demand by `RULES.md` v3.30.0. Numbers `02/05/06/10` are reserved.
+- **9 rule modules**, routed on demand by `RULES.md` v3.30.0. Numbers `02/05/06/10` are reserved.
 - Primary-source verification, uncertainty disclosure, workspace safety, scope reporting, Korean narrative style, and modern Go guidance.
 - Optional Dual-Mount access through `~/agentic` (Windows junction or POSIX symlink). When absent, use the installed plugin path. No link is created automatically.
 - **Separate opt-in package `enforced/`**: two hook registrations using one duplicated guard implementation, plus one persistent stdio MCP prose-scanner tool with 13 regex rules. See [enforced/README.md](enforced/README.md) for installation-root selection, host adapters, mode semantics, and limits.

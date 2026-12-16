@@ -1,4 +1,4 @@
-# 14. Decision Trailers on Agent Commits
+# 18. Decision Trailers on Agent Commits
 
 > **Trigger**: When an agent creates a git commit (`git commit`, a commit tool, or a commit step inside a harness workflow).
 
