@@ -104,3 +104,8 @@ Consult and read the target rule file immediately when your task matches any of 
 - **Trigger**: Before any action that deletes, publishes, merges, pays, changes permissions, writes to a remote system, or touches a credential.
 - **Target Path**: [~/agentic/rules/17-approval-tiers.md](~/agentic/rules/17-approval-tiers.md)
 - **Directive**: Tier each action as Proceed, Named, Explicit, or Never. At Explicit, stop and report the exact command, what changes and what cannot be undone, why, and the safer alternative already available; approval covers that one action in this run. Check credentials by presence only (`[ -n "${VAR:-}" ]`) and never print a secret.
+
+### 18. Decision Trailers on Agent Commits
+- **Trigger**: When an agent creates a git commit.
+- **Target Path**: [~/agentic/rules/18-decision-trailers.md](~/agentic/rules/18-decision-trailers.md)
+- **Directive**: End every agent-made commit with `Constraint:` / `Rejected:` / `Confidence:` / `Scope-risk:` / `Tested:` / `Not-tested:` trailers; `Tested:` names only commands that actually ran; repository conventions override.
